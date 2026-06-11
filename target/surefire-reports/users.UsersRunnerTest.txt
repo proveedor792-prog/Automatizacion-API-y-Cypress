@@ -1,0 +1,7 @@
+-------------------------------------------------------------------------------
+Test set: users.UsersRunnerTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.595 s <<< FAILURE! - in users.UsersRunnerTest
+testUsers  Time elapsed: 0.594 s  <<< ERROR!
+java.lang.RuntimeException: not found: users/users.feature
+
